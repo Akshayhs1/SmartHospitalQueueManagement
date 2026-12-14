@@ -1,0 +1,8 @@
+{
+  "name": "Smart Hospital Queue & Appointment Optimizer",
+  "description": "Healthcare queue and appointment management system featuring live token tracking, dynamic waiting-time prediction, smart slot optimization, role-based dashboards for patients, doctors, and administrators, and real-time consultation workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

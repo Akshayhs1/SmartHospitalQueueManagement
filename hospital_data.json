@@ -1,0 +1,690 @@
+{
+  "users": [
+    {
+      "id": "admin-root",
+      "name": "Hospital Administrator",
+      "email": "admin@hospital.com",
+      "phone": "+15550000000",
+      "role": "admin",
+      "createdAt": "2026-10-15T00:00:00.000Z",
+      "passwordHash": "347033ab6bbf7d481b8e651060099dac:e351af9e32d9ef80575bec9a32ca38a1a218dd8f1f567ed27077e092f9cd8ecbf6689688df745f33c1d2d019a911e81a8e644dff3e48ff7e0f94f3e6b2041510",
+      "isDeactivated": false,
+      "isDeleted": false
+    },
+    {
+      "id": "c68b360c-cc9f-40f4-ad82-84b0a5de81e6",
+      "name": "John Doe",
+      "phone": "+15559173010",
+      "role": "patient",
+      "gender": "Male",
+      "createdAt": "2026-10-15T12:29:57.546488+00:00",
+      "passwordHash": "1b6ee35978246195d8c2daa4604798b5:c4872000aa1037f555da36a9524865f56d756eac3f728868e43b55d5a5653cbeb9af58a768f9610b3a4c315db87dafa214f6e4d106917b4eb4b9f767fc114574",
+      "isDeactivated": true,
+      "isDeleted": true,
+      "email": null,
+      "dateOfBirth": null,
+      "age": null,
+      "doctorId": null,
+      "deletedAt": "2026-10-15T21:35:53.927Z"
+    },
+    {
+      "id": "cb251d25-6214-4552-8fef-388a699c3d55",
+      "name": "Dr. Alice Morgan",
+      "email": "dr.alice.1792067409395@hospital.org",
+      "phone": "+15554910722",
+      "role": "doctor",
+      "doctorId": "doc-1792067410036-5261d1",
+      "createdAt": "2026-10-15T12:30:10.036155+00:00",
+      "passwordHash": "f38b0311552ce48c494469a5614755d5:6f285aa60e3ac590741d3a74b48e4bac10563cb844783b8c47001aacf45ea861236f2bb9ad572d4f7c57337d39ee762968e8ead2a86252533765ac7c9fcf3da6",
+      "isDeactivated": true,
+      "isDeleted": true,
+      "dateOfBirth": null,
+      "age": null,
+      "gender": null,
+      "deletedAt": "2026-10-15T21:35:42.669Z"
+    },
+    {
+      "id": "2ba9d8ce-aa89-4ebe-8b26-1152de793327",
+      "name": "Bob Roberts",
+      "phone": "+15556835340",
+      "role": "patient",
+      "gender": "Male",
+      "createdAt": "2026-10-15T12:30:10.918478+00:00",
+      "passwordHash": "5a6c0f23cf9739aac292487700d794ab:0e5140c7b1284fc67b6de62130acf2498a28fba13d1167f42874a33f63be76f2a0039a60565ba9f3f2a46cd220dedd589ea2ad4e03d62bc905c6f8214cbe066e",
+      "isDeactivated": true,
+      "isDeleted": true,
+      "email": null,
+      "dateOfBirth": null,
+      "age": null,
+      "doctorId": null,
+      "deletedAt": "2026-10-15T21:35:56.334Z"
+    },
+    {
+      "id": "7cc75e36-684b-4ba3-b65d-1cbe26f493e5",
+      "name": "Dr. Evelyn Reed",
+      "email": "dr.evelyn.reed@hospital.test",
+      "phone": "+15550199",
+      "role": "doctor",
+      "doctorId": "doc-1792083315175-c730d7",
+      "createdAt": "2026-10-15T16:55:15.175775+00:00",
+      "passwordHash": "2bf3f3fb16a488b4aa5400d0b7617638:ef7507517115e8e6ddea7d405ed2d987fdd151eadb3f76ed2b3e50263a316d9406debe2d6679a3afe4c2f108f5c5210749ae1b3607159aafb5a8c8e94d4deec5",
+      "isDeactivated": true,
+      "isDeleted": true,
+      "dateOfBirth": null,
+      "age": null,
+      "gender": null,
+      "deletedAt": "2026-10-15T21:35:45.210Z"
+    },
+    {
+      "id": "usr-doc-1792100049613-e61f9a",
+      "name": "Dr. Marcus Vance",
+      "email": "dr.marcus.vance@hospital.org",
+      "phone": "+15554321098",
+      "role": "doctor",
+      "doctorId": "doc-1792100049613-1d2c37",
+      "createdAt": "2026-10-15T21:34:09.613Z",
+      "passwordHash": "1fd3254e7c3e7afb74d0d5dcd359d89a:1e4bb81863dcd2254c6def0db139912ac41688e2eb8a2b302d6356b9388f10e65b63765467374edafddc89ab6341f35fe06b8977bf5f4972326cd3af37fc46c3",
+      "isDeactivated": true,
+      "isDeleted": true,
+      "deletedAt": "2026-10-15T21:35:47.469Z"
+    },
+    {
+      "id": "usr-doc-1792100265292-c36ef6",
+      "name": "Dr Aditya",
+      "email": "aditya@gmail.com",
+      "phone": "8904569964",
+      "role": "doctor",
+      "doctorId": "doc-1792100265291-0f4d82",
+      "createdAt": "2026-10-15T21:37:45.292Z",
+      "passwordHash": "6eb4c4390197bb612d21013a6f9773f6:71c012673d3741fea97439eb07dc5441a9722e54043163c51188ee111f4b18497e7671ee8b920a82aa78257894aab87aff0bccd080ddb0483dc59333b3ef21de"
+    },
+    {
+      "id": "pat-1792100491427-cf9fb2",
+      "name": "Akshay H S",
+      "phone": "8217752945",
+      "email": "akshayhs@gmail.com",
+      "role": "patient",
+      "dateOfBirth": "2006-04-30",
+      "age": 20,
+      "gender": "Male",
+      "isDeactivated": false,
+      "isDeleted": false,
+      "createdAt": "2026-10-15T21:41:31.427Z",
+      "passwordHash": "57491dc6656b70b4faff03be1b76f8a6:a33a116918d74ecb31d06793fa094dab644108d11805259a7ef4586ae968f815db5240d47123fa6c928d5a1464610ef0b03682f51b89f21288595103cde954e1"
+    },
+    {
+      "id": "usr-doc-1792101919091-49c948",
+      "name": "Dr. Test Internist",
+      "email": "drtest@hospital.com",
+      "phone": "+15559998888",
+      "role": "doctor",
+      "doctorId": "doc-1792101919090-17defc",
+      "createdAt": "2026-10-15T22:05:19.091Z",
+      "passwordHash": "73a935e5e583e8876dab7ee27e909100:06521c189aaaefad2ae63ce8aa9b27413ba70bee9dc40e995078e68256a7d1a9271a8395326ad2aba50077be762fb8f96a108b11c909e83fbf09950b4153dd22",
+      "isDeactivated": true,
+      "isDeleted": true,
+      "deletedAt": "2026-10-15T22:05:19.284Z"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doc-1792067410036-5261d1",
+      "userId": "cb251d25-6214-4552-8fef-388a699c3d55",
+      "name": "Dr. Alice Morgan",
+      "email": "dr.alice.1792067409395@hospital.org",
+      "phone": "+15554910722",
+      "departmentId": "dept-card",
+      "specialization": "Interventional Cardiology",
+      "qualification": "MD, DM (Cardiology), FACC",
+      "hospitalDetails": "Cardiovascular Sciences Institute",
+      "room": "Room 201",
+      "photoUrl": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=400",
+      "avgConsultationMinutes": 15,
+      "status": "Offline",
+      "statusMessage": "Account deleted by administrator",
+      "isApproved": false,
+      "isActive": false,
+      "isDeleted": true,
+      "isQueuePaused": false,
+      "schedule": {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "startTime": "00:00",
+        "endTime": "24:00",
+        "is24Hours": true,
+        "slotIntervalMinutes": 60,
+        "hourlyCapacity": 6,
+        "lunchBreak": {
+          "start": "13:00",
+          "end": "14:00"
+        }
+      },
+      "createdAt": "2026-10-15T12:30:10.036155+00:00",
+      "deletedAt": "2026-10-15T21:35:42.669Z"
+    },
+    {
+      "id": "doc-1792083315175-c730d7",
+      "userId": "7cc75e36-684b-4ba3-b65d-1cbe26f493e5",
+      "name": "Dr. Evelyn Reed",
+      "phone": "+15550199",
+      "email": "dr.evelyn.reed@hospital.test",
+      "departmentId": "dept-genm",
+      "specialization": "Internal Medicine Specialist",
+      "qualification": "MD, FACP",
+      "hospitalDetails": "Outpatient Clinic",
+      "room": "Room 304",
+      "photoUrl": null,
+      "avgConsultationMinutes": 15,
+      "status": "Offline",
+      "statusMessage": "Account deleted by administrator",
+      "isApproved": false,
+      "isActive": false,
+      "isDeleted": true,
+      "isQueuePaused": false,
+      "breakStartedAt": null,
+      "breakEndsAt": null,
+      "schedule": {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "endTime": "24:00",
+        "startTime": "00:00",
+        "lunchBreak": {
+          "end": "14:00",
+          "start": "13:00"
+        },
+        "hourlyCapacity": 6
+      },
+      "createdAt": "2026-10-15T16:55:15.175775+00:00",
+      "deletedAt": "2026-10-15T21:35:45.210Z"
+    },
+    {
+      "id": "doc-1792100049613-1d2c37",
+      "userId": "usr-doc-1792100049613-e61f9a",
+      "name": "Dr. Marcus Vance",
+      "phone": "+15554321098",
+      "email": "dr.marcus.vance@hospital.org",
+      "departmentId": "dept-card",
+      "specialization": "Electrophysiology",
+      "qualification": "MD, FACC",
+      "hospitalDetails": "Central Hospital Clinic",
+      "room": "Room 205",
+      "photoUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=400",
+      "avgConsultationMinutes": 15,
+      "status": "Offline",
+      "statusMessage": "Account deleted by administrator",
+      "isApproved": false,
+      "isQueuePaused": false,
+      "schedule": {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "startTime": "00:00",
+        "endTime": "24:00",
+        "is24Hours": true,
+        "hourlyCapacity": 6,
+        "lunchBreak": {
+          "start": "13:00",
+          "end": "14:00"
+        }
+      },
+      "createdAt": "2026-10-15T21:34:09.613Z",
+      "isDeleted": true,
+      "isActive": false,
+      "deletedAt": "2026-10-15T21:35:47.469Z"
+    },
+    {
+      "id": "doc-1792100265291-0f4d82",
+      "userId": "usr-doc-1792100265292-c36ef6",
+      "name": "Dr Aditya",
+      "phone": "8904569964",
+      "email": "aditya@gmail.com",
+      "departmentId": "dept-genm",
+      "specialization": "general",
+      "qualification": "mbbs",
+      "hospitalDetails": "Central Hospital Outpatient Clinic",
+      "room": "Room 101",
+      "photoUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=400",
+      "avgConsultationMinutes": 15,
+      "status": "Available",
+      "statusMessage": "Queue Active",
+      "isApproved": true,
+      "isActive": true,
+      "isDeleted": false,
+      "isQueuePaused": false,
+      "schedule": {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "startTime": "09:00",
+        "endTime": "17:00",
+        "lunchBreak": {
+          "start": "13:00",
+          "end": "14:00"
+        },
+        "hourlyCapacity": 6
+      },
+      "createdAt": "2026-10-15T21:37:45.292Z"
+    },
+    {
+      "id": "doc-1792101919090-17defc",
+      "userId": "usr-doc-1792101919091-49c948",
+      "name": "Dr. Test Internist",
+      "phone": "+15559998888",
+      "email": "drtest@hospital.com",
+      "departmentId": "dept-genm",
+      "specialization": "Internal Medicine",
+      "qualification": "MD, FACP",
+      "hospitalDetails": "Central Hospital Clinic",
+      "room": "G01",
+      "photoUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=400",
+      "avgConsultationMinutes": 12,
+      "status": "Offline",
+      "statusMessage": "Account deleted by administrator",
+      "isApproved": false,
+      "isQueuePaused": false,
+      "schedule": {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "startTime": "00:00",
+        "endTime": "24:00",
+        "is24Hours": true,
+        "hourlyCapacity": 6
+      },
+      "createdAt": "2026-10-15T22:05:19.091Z",
+      "isDeleted": true,
+      "isActive": false,
+      "deletedAt": "2026-10-15T22:05:19.284Z"
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept-genm",
+      "name": "General Medicine",
+      "code": "GENM",
+      "category": "Primary Care & Internal Medicine",
+      "description": "Comprehensive adult health, diagnostic evaluations, acute illness, and systemic care.",
+      "treatments": [
+        "Routine Health Checkups",
+        "Hypertension Management",
+        "Infectious Illness Care",
+        "Diagnostic Workups"
+      ],
+      "icon": "Stethoscope",
+      "color": "#0284c7",
+      "floor": "Ground Floor, Wing A",
+      "roomNumbers": "G01 - G06",
+      "avgConsultationMinutes": 12,
+      "isActive": true
+    },
+    {
+      "id": "dept-card",
+      "name": "Cardiology",
+      "code": "CARD",
+      "category": "Cardiovascular Care",
+      "description": "Heart health, ECG diagnostics, arrhythmia, heart failure, and coronary artery assessment.",
+      "treatments": [
+        "Resting & Stress ECG",
+        "Echocardiography Review",
+        "Hypertension & Lipid Clinics",
+        "Heart Rhythm Evaluation"
+      ],
+      "icon": "HeartPulse",
+      "color": "#ef4444",
+      "floor": "Level 2, Wing A",
+      "roomNumbers": "201 - 206",
+      "avgConsultationMinutes": 15,
+      "isActive": true
+    },
+    {
+      "id": "dept-orth",
+      "name": "Orthopedics",
+      "code": "ORTH",
+      "category": "Bones & Movement",
+      "description": "Joint replacement, fracture triage, sports trauma, spine assessment, and arthritis therapy.",
+      "treatments": [
+        "Knee & Hip Joint Review",
+        "Sports Injury Assessment",
+        "Fracture Follow-ups",
+        "Arthritis Consultations"
+      ],
+      "icon": "Activity",
+      "color": "#3b82f6",
+      "floor": "Ground Floor, Wing B",
+      "roomNumbers": "101 - 106",
+      "avgConsultationMinutes": 12,
+      "isActive": true
+    },
+    {
+      "id": "dept-pedi",
+      "name": "Pediatrics",
+      "code": "PEDI",
+      "category": "Women & Children",
+      "description": "Infant care, childhood vaccination, growth monitoring, developmental assessments, and acute fever care.",
+      "treatments": [
+        "Child Growth & Wellness",
+        "Pediatric Vaccination Plans",
+        "Acute Childhood Infections",
+        "Developmental Assessments"
+      ],
+      "icon": "Baby",
+      "color": "#10b981",
+      "floor": "Level 1, Wing B",
+      "roomNumbers": "130 - 135",
+      "avgConsultationMinutes": 14,
+      "isActive": true
+    },
+    {
+      "id": "dept-obgy",
+      "name": "Obstetrics & Gynecology",
+      "code": "OBGY",
+      "category": "Women & Children",
+      "description": "Women’s health, prenatal & antenatal care, reproductive medicine, and gynecological wellness.",
+      "treatments": [
+        "Antenatal & Prenatal Checks",
+        "Ultrasound Review",
+        "PCOS & Menstrual Health",
+        "Cervical Health Screenings"
+      ],
+      "icon": "HeartPulse",
+      "color": "#ec4899",
+      "floor": "Level 3, Wing A",
+      "roomNumbers": "301 - 306",
+      "avgConsultationMinutes": 15,
+      "isActive": true
+    },
+    {
+      "id": "dept-derm",
+      "name": "Dermatology",
+      "code": "DERM",
+      "category": "Head, Neck & Senses",
+      "description": "Skin health, eczema management, psoriasis care, acne treatment, allergy skin testing, and minor biopsies.",
+      "treatments": [
+        "Clinical Skin Evaluations",
+        "Eczema & Psoriasis Care",
+        "Mole & Lesion Screening",
+        "Contact Dermatitis Testing"
+      ],
+      "icon": "Sparkles",
+      "color": "#f43f5e",
+      "floor": "Level 3, Wing A",
+      "roomNumbers": "350 - 354",
+      "avgConsultationMinutes": 15,
+      "isActive": true
+    },
+    {
+      "id": "dept-ent",
+      "name": "ENT (Ear, Nose & Throat)",
+      "code": "ENT",
+      "category": "Head, Neck & Senses",
+      "description": "Ear infections, nasal obstruction, tonsil conditions, hearing evaluations, and sinus assessments.",
+      "treatments": [
+        "Hearing Loss & Audiometry Review",
+        "Sinusitis & Nasal Endoscopy",
+        "Tonsil & Throat Consults",
+        "Vertigo Assessment"
+      ],
+      "icon": "Activity",
+      "color": "#0891b2",
+      "floor": "Level 1, Wing A",
+      "roomNumbers": "G35 - G38",
+      "avgConsultationMinutes": 15,
+      "isActive": true
+    },
+    {
+      "id": "dept-opht",
+      "name": "Ophthalmology (Eye Care)",
+      "code": "OPHT",
+      "category": "Head, Neck & Senses",
+      "description": "Comprehensive vision testing, intraocular pressure checks, cataract triage, and retinal health checks.",
+      "treatments": [
+        "Visual Acuity & Refraction",
+        "Glaucoma & IOP Screening",
+        "Diabetic Eye Examinations",
+        "Cataract Pre-Op Consults"
+      ],
+      "icon": "Eye",
+      "color": "#06b6d4",
+      "floor": "Level 2, Wing B",
+      "roomNumbers": "G30 - G34",
+      "avgConsultationMinutes": 15,
+      "isActive": true
+    },
+    {
+      "id": "dept-dent",
+      "name": "Dentistry",
+      "code": "DENT",
+      "category": "Head, Neck & Senses",
+      "description": "Tooth extractions, dental hygiene, cavity fillings, root canals, oral radiography, and dental trauma care.",
+      "treatments": [
+        "Dental Exams & Diagnostic X-rays",
+        "Periodontal Gum Evaluation",
+        "Tooth Pain & Restorations",
+        "Wisdom Tooth Consultations"
+      ],
+      "icon": "Smile",
+      "color": "#0e7490",
+      "floor": "Ground Floor, Wing C",
+      "roomNumbers": "G40 - G44",
+      "avgConsultationMinutes": 20,
+      "isActive": true
+    },
+    {
+      "id": "dept-gsur",
+      "name": "General Surgery",
+      "code": "GSUR",
+      "category": "Surgery & Critical Services",
+      "description": "Surgical consultations for abdominal, hernia, gallstone, appendiceal, and soft-tissue procedures.",
+      "treatments": [
+        "Hernia Repair Consultations",
+        "Gallbladder (Laparoscopic) Consults",
+        "Appendicitis Evaluation",
+        "Minor Soft Tissue Surgeries"
+      ],
+      "icon": "Scissors",
+      "color": "#475569",
+      "floor": "Level 1, Wing A",
+      "roomNumbers": "140 - 144",
+      "avgConsultationMinutes": 15,
+      "isActive": true
+    },
+    {
+      "id": "dept-neur",
+      "name": "Neurology",
+      "code": "NEUR",
+      "category": "Brain & Mental Health",
+      "description": "Neurological evaluations for migraines, epilepsy, neuropathy, Parkinson’s, and stroke recovery.",
+      "treatments": [
+        "Headache & Migraine Clinics",
+        "Epilepsy Monitoring",
+        "Neuropathy Workups",
+        "Memory & Cognitive Review"
+      ],
+      "icon": "Brain",
+      "color": "#8b5cf6",
+      "floor": "Level 2, Wing C",
+      "roomNumbers": "220 - 224",
+      "avgConsultationMinutes": 20,
+      "isActive": true
+    },
+    {
+      "id": "dept-phys",
+      "name": "Physiotherapy & Rehabilitation",
+      "code": "PHYS",
+      "category": "Bones & Movement",
+      "description": "Physical therapy, post-op mobility recovery, ergonomic conditioning, and injury rehab.",
+      "treatments": [
+        "Post-Op Knee/Hip Rehab",
+        "Spine Mobility Exercises",
+        "Sports Injury Conditioning",
+        "Neuromotor Physical Therapy"
+      ],
+      "icon": "Activity",
+      "color": "#2563eb",
+      "floor": "Level 1, Wing B",
+      "roomNumbers": "107 - 112",
+      "avgConsultationMinutes": 20,
+      "isActive": true
+    }
+  ],
+  "appointments": [
+    {
+      "id": "appt-1792067411703-f44b3c",
+      "tokenNumber": "CARD-101",
+      "patientId": "2ba9d8ce-aa89-4ebe-8b26-1152de793327",
+      "patientName": "Bob Roberts",
+      "patientPhone": "+15556835340",
+      "patientAge": null,
+      "patientGender": "Male",
+      "doctorId": "doc-1792067410036-5261d1",
+      "departmentId": "dept-card",
+      "date": "2026-10-15",
+      "timeSlot": "09:00 AM – 10:00 AM",
+      "reasonForVisit": "Health checkup",
+      "status": "Completed",
+      "estimatedWaitMinutes": 0,
+      "checkedInAt": "2026-10-15T12:30:11.974Z",
+      "consultationStartedAt": "2026-10-15T21:34:38.588Z",
+      "consultationCompletedAt": "2026-10-15T21:34:41.888Z",
+      "notes": "Patient BP 120/80, normal sinus rhythm.",
+      "createdAt": "2026-10-15T12:30:11.854205+00:00"
+    },
+    {
+      "id": "appt-1792100070607-3e19b9",
+      "tokenNumber": "CARD-101",
+      "patientId": "2ba9d8ce-aa89-4ebe-8b26-1152de793327",
+      "patientName": "Bob Roberts",
+      "patientPhone": "+15556835340",
+      "patientAge": null,
+      "patientGender": "Male",
+      "doctorId": "doc-1792100049613-1d2c37",
+      "departmentId": "dept-card",
+      "date": "2026-10-16",
+      "timeSlot": "09:00 AM – 10:00 AM",
+      "reasonForVisit": "Heart rhythm check",
+      "status": "Cancelled",
+      "createdAt": "2026-10-15T21:34:30.607Z",
+      "notes": "Doctor account deleted by hospital administration"
+    },
+    {
+      "id": "appt-1792100534836-8e8377",
+      "tokenNumber": "GENM-101",
+      "patientId": "pat-1792100491427-cf9fb2",
+      "patientName": "Akshay H S",
+      "patientPhone": "8217752945",
+      "patientAge": 20,
+      "patientGender": "Male",
+      "doctorId": "doc-1792100265291-0f4d82",
+      "departmentId": "dept-genm",
+      "date": "2026-10-16",
+      "timeSlot": "04:00 AM – 05:00 AM",
+      "reasonForVisit": "fever",
+      "status": "Checked In",
+      "createdAt": "2026-10-15T21:42:14.837Z",
+      "checkedInAt": "2026-10-15T21:42:46.134Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1792100566134-9c1ed7",
+      "userId": "pat-1792100491427-cf9fb2",
+      "title": "Checked In Successfully",
+      "message": "You are in line for Dr Aditya. Queue position: #1. Est. wait: 5 min.",
+      "type": "queue",
+      "timestamp": "2026-10-15T21:42:46.134Z",
+      "read": true,
+      "relatedAppointmentId": "appt-1792100534836-8e8377"
+    },
+    {
+      "id": "notif-1792100534837-188922",
+      "userId": "usr-doc-1792100265292-c36ef6",
+      "title": "New Appointment: Akshay H S",
+      "message": "Booked for 2026-10-16 at 04:00 AM – 05:00 AM (Token GENM-101).",
+      "type": "booking",
+      "timestamp": "2026-10-15T21:42:14.837Z",
+      "read": true,
+      "relatedAppointmentId": "appt-1792100534836-8e8377"
+    },
+    {
+      "id": "notif-1792100534837-6fa987",
+      "userId": "pat-1792100491427-cf9fb2",
+      "title": "Token GENM-101 Confirmed",
+      "message": "Your appointment with Dr Aditya (General Medicine) is confirmed for 2026-10-16 at 04:00 AM – 05:00 AM.",
+      "type": "token",
+      "timestamp": "2026-10-15T21:42:14.837Z",
+      "read": true,
+      "relatedAppointmentId": "appt-1792100534836-8e8377"
+    },
+    {
+      "id": "notif-1792100081888-8899f1",
+      "userId": "2ba9d8ce-aa89-4ebe-8b26-1152de793327",
+      "title": "Consultation Completed",
+      "message": "Your consultation with Dr. Alice Morgan has completed.",
+      "type": "status",
+      "timestamp": "2026-10-15T21:34:41.888Z",
+      "read": false,
+      "relatedAppointmentId": "appt-1792067411703-f44b3c"
+    },
+    {
+      "id": "notif-1792100078588-b6355c",
+      "userId": "2ba9d8ce-aa89-4ebe-8b26-1152de793327",
+      "title": "Your Turn! Please Enter Room",
+      "message": "Dr. Alice Morgan is ready for you in Room 201. Token: CARD-101.",
+      "type": "turn",
+      "timestamp": "2026-10-15T21:34:38.588Z",
+      "read": false,
+      "relatedAppointmentId": "appt-1792067411703-f44b3c"
+    },
+    {
+      "id": "notif-1792100070607-e10d2b",
+      "userId": "usr-doc-1792100049613-e61f9a",
+      "title": "New Appointment: Bob Roberts",
+      "message": "Booked for 2026-10-16 at 09:00 AM – 10:00 AM (Token CARD-101).",
+      "type": "booking",
+      "timestamp": "2026-10-15T21:34:30.607Z",
+      "read": false,
+      "relatedAppointmentId": "appt-1792100070607-3e19b9"
+    },
+    {
+      "id": "notif-1792100070607-e2d1d3",
+      "userId": "2ba9d8ce-aa89-4ebe-8b26-1152de793327",
+      "title": "Token CARD-101 Confirmed",
+      "message": "Your appointment with Dr. Marcus Vance (Cardiology) is confirmed for 2026-10-16 at 09:00 AM – 10:00 AM.",
+      "type": "token",
+      "timestamp": "2026-10-15T21:34:30.607Z",
+      "read": false,
+      "relatedAppointmentId": "appt-1792100070607-3e19b9"
+    }
+  ]
+}
